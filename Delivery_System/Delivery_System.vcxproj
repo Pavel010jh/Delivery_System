@@ -125,13 +125,19 @@
   <ItemGroup>
     <ClCompile Include="Address.cpp" />
     <ClCompile Include="Client.cpp" />
+    <ClCompile Include="Courier.cpp" />
     <ClCompile Include="Delivery_System.cpp" />
     <ClCompile Include="Parcel.cpp" />
+    <ClCompile Include="Tariff.cpp" />
+    <ClCompile Include="Warehouse.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="Address.h" />
     <ClInclude Include="Client.h" />
+    <ClInclude Include="Courier.h" />
     <ClInclude Include="Parcel.h" />
+    <ClInclude Include="Tariff.h" />
+    <ClInclude Include="Warehouse.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
